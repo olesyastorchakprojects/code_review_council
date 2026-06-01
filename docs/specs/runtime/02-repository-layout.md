@@ -90,6 +90,7 @@ Required ingest files for the current MVP:
 src/ingest/
 ├── __init__.py
 ├── github_client.py
+├── github_review_mcp_server.py
 ├── webhook_provisioning.py
 ├── webhook_receiver.py
 └── events.py
@@ -101,6 +102,11 @@ src/ingest/
   - define `GitHubClient`
   - define GitHub client exceptions
   - define `GitHubWebhook`
+
+- `github_review_mcp_server.py`
+  - define `GitHubReviewMcpServer`
+  - define MCP server exceptions
+  - define `GetFileContentsToolResult`
 
 - `webhook_provisioning.py`
   - define `WebhookProvisioning`

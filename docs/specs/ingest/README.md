@@ -175,6 +175,18 @@ Recommended topics:
 - trace attributes worth recording
 - failures worth surfacing for debugging
 
+### 10. `10-github-review-mcp-server.md`
+
+Defines the narrow MCP server used by the PR review agent.
+
+Recommended topics:
+
+- MCP tool registration
+- tool input schema
+- mapping from MCP tool calls to `github_client`
+- tool error translation
+- minimal file-content access contract
+
 ## Open Questions To Close In Later Specs
 
 - Should `ReviewPacket` contain only diff data or diff plus full contents of
